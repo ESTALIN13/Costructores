@@ -28,7 +28,11 @@ public class Costructoress {
        System.out.println(auto.getMarca()); 
        Vehiculo auto1 = new Vehiculo("Marca"); 
        System.out.println(auto1.getMarca()); 
-       
+       //studiantes 
+       Estudiante estu1 = new Estudiante("juanito");
+       Estudiante estu2 = new Estudiante(estu1); 
+       System.out.println(estu1.getNombre());
+        System.out.println(estu2.getNombre());
     }
     
 }
